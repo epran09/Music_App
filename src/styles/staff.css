@@ -1,0 +1,15 @@
+.staff-container {
+  margin: 20px 0;
+  padding: 10px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+.staff-container svg {
+  display: block;
+}
+
+.vf-stavenote {
+  transition: opacity 0.2s ease;
+}

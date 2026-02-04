@@ -1,0 +1,62 @@
+.lesson-header {
+  margin-bottom: 2.5rem;
+}
+
+.lesson-header h1 {
+  font-size: 2rem;
+  margin-bottom: 0.25rem;
+}
+
+.lesson-header p {
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.lesson-section {
+  margin-bottom: 2rem;
+}
+
+.lesson-section h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.lesson-section p {
+  font-size: 1rem;
+}
+
+.info-card {
+  background: var(--card);
+  border-left: 4px solid var(--primary);
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+.try-it {
+  border: 2px dashed var(--border);
+  border-radius: 12px;
+  padding: 1.25rem;
+  margin-top: 3rem;
+}
+
+.try-it strong {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.lesson-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 4rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+
+.music-staff {
+  display: flex;
+  justify-content: center;
+  margin: 2rem 0;
+}
+
